@@ -1,6 +1,6 @@
 # Cardiovascular Disease Prediction Using Machine Learning
 
-## 📌 Project Overview
+## Project Overview
 
 This project focuses on analyzing patient health and lifestyle information and building machine learning classification models to predict whether a person has cardiovascular disease or not.
 
@@ -12,7 +12,7 @@ The main objective is to compare multiple classification algorithms and identify
 
 ---
 
-## 🎯 Problem Statement
+## Problem Statement
 
 Cardiovascular disease is a major health concern, and identifying individuals who may have cardiovascular disease can support early risk assessment.
 
@@ -22,7 +22,7 @@ Multiple classification algorithms are implemented and compared using Recall as 
 
 ---
 
-## 📂 Dataset
+## Dataset
 
 The project uses the **Cardiovascular Disease dataset** containing **70,000 patient records** and 13 original columns.
 
@@ -53,7 +53,7 @@ The project uses the **Cardiovascular Disease dataset** containing **70,000 pati
 
 ---
 
-# 🧹 Data Cleaning
+# Data Cleaning
 
 The dataset was checked and cleaned before performing machine learning.
 
@@ -104,7 +104,7 @@ df = df[
 
 ---
 
-# 🔎 Exploratory Data Analysis (EDA)
+# Exploratory Data Analysis (EDA)
 
 EDA was performed to understand the distribution of the data and investigate relationships between patient characteristics and cardiovascular disease.
 
@@ -119,7 +119,7 @@ This means accuracy and recall can both be useful evaluation metrics, while Reca
 
 ---
 
-## 👥 Gender Analysis
+## Gender Analysis
 
 Cardiovascular disease rates were compared across gender groups.
 
@@ -130,7 +130,7 @@ The difference between the groups was relatively small.
 
 ---
 
-## 🧪 Cholesterol Analysis
+## Cholesterol Analysis
 
 Cardiovascular disease rate increased across the cholesterol levels:
 
@@ -144,7 +144,7 @@ This showed a notable relationship between cholesterol level and cardiovascular 
 
 ---
 
-## 🩸 Glucose Analysis
+## Glucose Analysis
 
 Disease rates across glucose categories were approximately:
 
@@ -156,7 +156,7 @@ Disease rates across glucose categories were approximately:
 
 ---
 
-## 🚬 Smoking Analysis
+## Smoking Analysis
 
 The dataset showed:
 
@@ -165,7 +165,7 @@ The dataset showed:
 
 ---
 
-## 🍺 Alcohol Analysis
+## Alcohol Analysis
 
 The observed disease rates were approximately:
 
@@ -174,7 +174,7 @@ The observed disease rates were approximately:
 
 ---
 
-## 🏃 Physical Activity Analysis
+## Physical Activity Analysis
 
 The observed disease rates were approximately:
 
@@ -183,7 +183,7 @@ The observed disease rates were approximately:
 
 ---
 
-## 🎂 Age Analysis
+## Age Analysis
 
 Average age:
 
@@ -196,7 +196,7 @@ The cardiovascular-disease group had a higher average age in this dataset.
 
 ---
 
-# 📊 Correlation Analysis
+# Correlation Analysis
 
 Correlation analysis was performed to understand relationships between numerical variables and the target.
 
@@ -215,7 +215,7 @@ These correlations were used as one input when considering feature selection, bu
 
 ---
 
-# ⚙️ Feature Engineering
+# Feature Engineering
 
 BMI was created using height and weight:
 
@@ -242,7 +242,7 @@ For the final selected feature set used in the deployed model, these additional 
 
 ---
 
-# 🎯 Feature Selection
+# Feature Selection
 
 Feature selection was performed to reduce unnecessary or redundant variables and create a suitable feature set for the classification models.
 
@@ -272,7 +272,7 @@ selected_features = [
 
 ---
 
-# 🔄 Data Preprocessing
+# Data Preprocessing
 
 A `ColumnTransformer` was used to apply different preprocessing techniques to different feature types.
 
@@ -313,7 +313,7 @@ handle_unknown="ignore"
 
 ---
 
-# 🧠 Machine Learning Algorithms
+# Machine Learning Algorithms
 
 The project compares multiple classification algorithms.
 
@@ -333,7 +333,7 @@ Hyperparameter tuning was performed using cross-validation, primarily optimizing
 
 ---
 
-# 🔧 Hyperparameter Tuning
+# Hyperparameter Tuning
 
 `RandomizedSearchCV` and/or `GridSearchCV` were used depending on the model.
 
@@ -357,7 +357,7 @@ The test dataset was kept separate from hyperparameter tuning to avoid test-data
 
 ---
 
-# 📈 Model Evaluation
+# Model Evaluation
 
 Because the project focuses on identifying cardiovascular disease cases, **Recall** was used as the primary model-selection metric.
 
@@ -382,7 +382,7 @@ Other useful classification metrics include:
 
 ---
 
-# 🏆 Model Recall Comparison
+# Model Recall Comparison
 
 The following are the reported **test-set Recall scores** from the model notebooks:
 
@@ -423,7 +423,7 @@ The reported cross-validation Recall for this configuration was approximately **
 
 ---
 
-# 🚀 Deployment
+# Deployment
 
 The selected AdaBoost model was prepared for deployment using a complete Scikit-learn pipeline.
 
@@ -460,7 +460,7 @@ The saved bundle contains:
 
 ---
 
-# 🖥️ Streamlit Application
+# Streamlit Application
 
 A Streamlit application was created to provide an interactive interface for cardiovascular disease prediction.
 
@@ -497,7 +497,7 @@ NO / YES Result
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 ```text
 Cardiovascular_Disease_Prediction/
@@ -537,7 +537,7 @@ Cardiovascular_Disease_Prediction/
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 ### Programming Language
 
@@ -574,7 +574,7 @@ Cardiovascular_Disease_Prediction/
 
 ---
 
-# 📌 Key Project Findings
+# Key Project Findings
 
 - The target variable is approximately balanced between cardiovascular disease and no cardiovascular disease.
 - Cholesterol level showed a noticeable relationship with cardiovascular disease in the dataset.
@@ -587,7 +587,7 @@ Cardiovascular_Disease_Prediction/
 
 ---
 
-# ⚠️ Disclaimer
+# Disclaimer
 
 This project is developed for **educational and machine learning demonstration purposes**.
 
@@ -595,17 +595,7 @@ The predictions generated by the application should **not be considered a medica
 
 ---
 
-# 👨‍💻 Author
-
-**Bhargav Naidu**
-
-B.Tech – Computer Science and Engineering
-
-Interested in Data Analytics and Machine Learning.
-
----
-
-## ⭐ Project Workflow
+## Project Workflow
 
 ```text
                 DATASET
